@@ -22,10 +22,7 @@ export class DynamicNumber {
   });
 
   addNumber() {
-    this.section.update((s) => ({
-      ...s,
-      numbers: [...s.numbers, createNumber()],
-    }));
+    this.section.update(s => ({ ...s, numbers: [...s.numbers, createNumber()], }));
   }
 
   removeNumber(index: number) {

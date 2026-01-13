@@ -20,6 +20,7 @@ export class DynamicSection {
     effect(() => {
       const modelData = this.sections();
       this.dataStorage.set(modelData);
+
     });
   }
   addSection() {

@@ -20,7 +20,7 @@
 }
 
 button {
-  &:hover {
+  &:hover:not(:disabled) {
     scale: 1.2;
   }
   &:active {
